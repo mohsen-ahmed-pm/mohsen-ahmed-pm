@@ -17,7 +17,7 @@ Also exploring human-in-the-loop design patterns and Claude Code for PM-led prot
 **What:** Unified Python interface routing prompts across GPT-4o, Gemini 2.5 Flash, Claude Sonnet, and Mistral 7B — built as a hands-on deep-dive into AI APIs and multi-model comparison  
 
 ### Data Jobs Dashboard **[Repo](https://github.com/mohsen-ahmed-pm/Power-BI-Dashboards)**
-**Why:** Wanted to demonstrate end-to-end BI skills using published data jobs from 2024
+**Why:** Wanted to demonstrate end-to-end BI skills using published data jobs from 2024  
 **What:** Interactive Power BI report on 2024 data science job market trends — salary benchmarks, role distribution, and geospatial demand, with drill-through navigation for role-specific deep dives  
 
 ## Connect
