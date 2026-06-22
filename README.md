@@ -2,11 +2,13 @@
 I'm a Senior Product Manager with 10+ years building data and AI products across financial services, healthcare and hospitality. Now upskilling hands-on in AI/ML — building real tools, not just managing them.
 
 ## What I'm working on
-**Climate Peer Comparison Tool** — AI-powered report generator that benchmarks companies on GHG emissions using open-source data from Climate Data Utility. Two-stage pipeline: Python pulls and structures the data, Claude generates the narrative. Output: a formatted report.
-
-Also exploring human-in-the-loop design patterns and Claude Code for PM-led prototyping.
+Exploring human-in-the-loop design patterns and Claude Code for PM-led prototyping.
 
 ## What I've built
+
+### Climate Peer Comparison **[Repo](https://github.com/mohsen-ahmed-pm/cdu-climate-peer-comparison-mcp)**
+**Why:** Companies make public climate pledges, but it's hard to tell who's actually on track vs. who's just making promises — wanted a way to check stated targets against real emissions data instead of self-reported marketing  
+**What:** A Claude Skill (MCP server + CLI) that generates climate peer comparison reports for any industry sector — pulls live emissions, target, and disclosure data from the Climate Data Utility (CDU) API, ranks companies, and flags the gap between stated targets and actual emissions trends. Runs conversationally inside Claude, or via CLI with synthetic demo data for safe public sharing. Built with Python, FastMCP, Playwright, and Claude
 
 ### PM Job Search Agent **[Repo](https://github.com/mohsen-ahmed-pm/pm-job-search-agent)**
 **Why:** Was spending way too much time manually searching for PM roles. Opportunity to automate the job search process using AI  
